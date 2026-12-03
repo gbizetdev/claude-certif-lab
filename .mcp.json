@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "support": {
+      "command": "npx",
+      "args": ["tsx", "mcp/support-server.ts"],
+      "env": { "SUPPORT_API_TOKEN": "${SUPPORT_API_TOKEN}" }
+    }
+  }
+}

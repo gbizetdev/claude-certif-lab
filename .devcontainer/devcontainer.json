@@ -1,0 +1,10 @@
+{
+  "name": "claude-certif-lab",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install && npm install -g @anthropic-ai/claude-code",
+  "secrets": {
+    "ANTHROPIC_API_KEY": {
+      "description": "Clé API Anthropic. Utilisez une clé dédiée avec un plafond de dépenses."
+    }
+  }
+}
